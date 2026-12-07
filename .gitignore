@@ -1,0 +1,8 @@
+# Python & temporary build artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# Large temporary Office / PDF scratch files
+~$*.docx
+*.tmp
